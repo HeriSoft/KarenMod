@@ -1,9 +1,9 @@
 {
-  "version": "1.0.0",
-  "date": "2026-11-30",
-  "notes": "First release of Karen Mod. Free: up to 10 games per month. Pro: unlimited games and game mod requests. Voice Studio Pro keys work in Karen Mod. Automatic updates from GitHub, verified by digital signature.",
-  "url": "https://github.com/HeriSoft/KarenMod/releases/download/v1.0.0/KarenMod-1.0.0.exe",
-  "sha256": "4e2f915e70e9200833b33d97dbd4f32426f5b8705e837b2d50560c950850e8c6",
-  "size": 2222592,
-  "sig": "UjorSRILZYE16FWQL35gFZJ1U+XWEmqXvQS0EQaexUfYolFHlwOlDZ7w/PiNKCT2E7yXqHwPQDBTQC8bBr+RPYN2w0wrMXugu+SsOZiL+SARPhfg9HYPtkmeENeRsOEVzmXwmYzgT7RKZ8uiwVoXx5GbuNKLUczCnj58ch931VP6RtomlaZeOqPeLyh7COJ/BU0eD1hoLM+j7pmdeZBOswYQl7xOwdbTqJD4q5/fToP5RNIhH+QuLGyK7XrYEMp0zystYRxtHtziBEUUTfYdfuUGcHeLIoTDivhCtmlqZtV69KSs3jt0fcvAohWJ0umsvC/W6l1jo1JtIvlGBslm/4TGN6T4qkCHClRSlqd/gLZLPb1pCZiR/C07KYOgg74uG+9UXc7YGzITFTVye1ddHY0E/w8AYQdI/tGHdgQlOguI9dAxPOhSisc14q3dh5KIcl82cFF3R0aJ/dGl16GD/ZW7qBEhT05/gzyfyQVdPyZ0w5hprZqGEz4q2SfJ+CnF"
+  "version": "1.1.0",
+  "date": "2026-12-02",
+  "notes": "Downloaded mods are now stored encrypted in a hidden folder and only work on this PC. New Delete mod button to remove a downloaded mod. The Open mods folder button is removed. The license is checked every time you start a mod. Free needs an internet connection to start a mod. Free: 2 games per month. Starting a mod counts toward the month, like downloading it. New game: Aksun.",
+  "url": "https://github.com/HeriSoft/KarenMod/releases/download/v1.1.0/KarenMod-1.1.0.exe",
+  "sha256": "80f35b26e6f8f39c2d065e35f61c3d68a34b4d26f5dae77971cf34044be75db8",
+  "size": 2221056,
+  "sig": "tqyig1X6W8/v4fFPoKUgPrlaiq6BFyCmbWSvvZHLvhDdruLBLjbrN2gQSZwzLfP7XRHwDqSSRzFVZKa5SVe2xr60N1Y4tbK4SCW8tkHE/wjDYLiHdMOh7ZliM96/S03UEwlD4jUdO/Tsm+No4T8xWjV4KDBKowtL+KmHLJueBhCvECx4lR+Shd3grGmsVDeZ6hBkoXlFpRORd9sbc6Xlg1kRvKSa5s/O2gLAi/fcAR80PQRkF1vATa4eIsskLsklhKMcQho8eAMGTvlLHiLA1TYSCT3Z7RSo5wxJ4u+gyYDQwlNhX8w/MNABjeIF/ITmOXy2gpFngYccYgyun7DAPqXWIxZDxSyLxLcKfejUymsg+uj4s/sIqDqyHKCtVPeg8aah2gFrsnpEqvpqLdcYoqbOORkoUZ/23Y5oDKDKNCR+2xcWOozUtAulNOwBTdtPQe28Ly+vEprMsjZxkHq0q5XxhO0WAkTK/rMPygoEgW6/xikqkvz6k7NDAgqFDxDm"
 }

@@ -4,9 +4,9 @@
 
 A mod loader for **offline single-player games** on Windows 10/11 (64-bit). Pick a game, download its mod, start the game and press one button.
 
-**[⬇ Download Karen Mod v1.0.0](https://github.com/HeriSoft/KarenMod/releases/download/v1.0.0/KarenMod-1.0.0.exe)**
+**[⬇ Download Karen Mod v1.1.0](https://github.com/HeriSoft/KarenMod/releases/download/v1.1.0/KarenMod-1.1.0.exe)**
 
-<sub>SHA-256: `4e2f915e70e9200833b33d97dbd4f32426f5b8705e837b2d50560c950850e8c6`</sub>
+<sub>SHA-256: `80f35b26e6f8f39c2d065e35f61c3d68a34b4d26f5dae77971cf34044be75db8`</sub>
 
 ## Supported games
 
@@ -15,6 +15,8 @@ A mod loader for **offline single-player games** on Windows 10/11 (64-bit). Pick
 | AssaultCube | 1.3.0.2 | Lock health, armour, ammo and grenades, no recoil, bot list and on-screen boxes. Bot matches only |
 | The Flame in the Flood | Windows 64-bit | Lock survival stats and raft health, no food spoilage, durability, item uses, wildlife boxes |
 | GTA V Enhanced | 1.0.1158.16 | Money, ammo, wanted level, god mode. Story mode only, BattlEye off |
+| GTA San Andreas | Steam (gta-sa.exe) | Separate control window, windowed mode, lock health/armour, infinite ammo, money, wanted level, weather and weapon cheats, territories, teleport to map marker, police outfits and allies |
+| Aksun | Steam/offline (Aksun.exe) | Separate control window, god mode, lock health, infinite stamina, infinite Divine Power (endless Awaken), Blood Shards, Dice, Anvil Stones and permanent resources |
 | Plants vs. Zombies GOTY | 1.2.0.1073 | Set sun, free planting, no seed cooldown, zombie boxes |
 | Neighbours back From Hell | Windows 64-bit | Infinite lives, silent Woody, full rage bar, game speed |
 | Yu-Gi-Oh! Forbidden Memories | PS1 USA (SLUS-01411), DuckStation | Lock LP, win now, Starchips, all 722 cards |
@@ -24,7 +26,7 @@ The app always shows the current list. Other game versions may not work. Games, 
 
 ## How to use
 
-1. Put `KarenMod-1.0.0.exe` in a folder you can write to (not `Program Files`) and open it.
+1. Put `KarenMod-1.1.0.exe` in a folder you can write to (not `Program Files`) and open it.
 2. Select a game and press **Download**.
 3. Start the game and load into a level.
 4. Press **Inject** (menu inside the game) or **Run tool** (separate window).
@@ -70,7 +72,7 @@ Karen Mod là trình nạp mod cho **game offline chơi đơn** trên Windows 10
 
 ### Cách dùng
 
-1. Đặt `KarenMod-1.0.0.exe` vào thư mục ghi được (không đặt trong `Program Files`) rồi mở lên.
+1. Đặt `KarenMod-1.1.0.exe` vào thư mục ghi được (không đặt trong `Program Files`) rồi mở lên.
 2. Chọn game, bấm **Download**.
 3. Mở game và vào màn chơi.
 4. Bấm **Inject** (menu trong game) hoặc **Run tool** (cửa sổ riêng).
@@ -80,7 +82,7 @@ Karen Mod là trình nạp mod cho **game offline chơi đơn** trên Windows 10
 
 ### Free và Pro
 
-- **Free:** tải 10 game khác nhau mỗi tháng. Tải lại cùng game không trừ lượt.
+- **Free:** dùng 2 game khác nhau mỗi tháng (tải hoặc chạy mod đều tính; dùng lại cùng game không trừ thêm lượt). Free cần có mạng khi chạy mod.
 - **Pro:** không giới hạn số game và được gửi yêu cầu làm mod.
 - Bấm nút **Free** ở góc dưới bên trái để nhập key. **Key Pro của Voice Studio dùng được luôn.** Mỗi key gắn với một máy.
 
